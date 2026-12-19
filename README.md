@@ -45,3 +45,7 @@
 - [LIQ HDR & HDMI](https://github.com/ejgloverlab/liq-hdr-hdmi)
 
 [Lab website](https://www.ejgloverlab.com/3dprints).
+
+## License
+
+GloverLab-authored materials in this collection are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See `LICENSE`.
