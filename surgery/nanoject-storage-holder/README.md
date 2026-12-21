@@ -16,6 +16,4 @@ Use three hinge pins. Mount to a flat surface with adhesive strips, an M4 screw 
 
 <img src="images/stereotax-pipette-holder-1.jpg" alt="Nanoject Storage Holder — additional view 1" width="300"> <img src="images/stereotax-pipette-holder-2.jpg" alt="Nanoject Storage Holder — additional view 2" width="300">
 
-<img src="images/stereotax-pipette-holder-3.jpg" alt="Nanoject Storage Holder — additional view 3" width="300">
-
 [General printing guidance](../../README.md#printing)

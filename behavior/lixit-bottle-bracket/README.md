@@ -10,6 +10,6 @@ No supports.
 
 ## Additional views
 
-<img src="images/operant-bottle-bracket-1.jpg" alt="Lixit Bottle Bracket — additional view 1" width="300"> <img src="images/operant-bottle-bracket-2.jpg" alt="Lixit Bottle Bracket — additional view 2" width="300">
+<img src="images/operant-bottle-bracket-1.jpg" alt="Lixit Bottle Bracket — additional view 1" width="300">
 
 [General printing guidance](../../README.md#printing)

@@ -13,6 +13,6 @@ For Bio-Serv liquid feeding tubes with or without brackets. Available in 12-bott
 
 ## Additional views
 
-<img src="images/liquid-diet-bottle-holder-1.jpg" alt="Liquid Diet Bottle Holder — additional view 1" width="300"> <img src="images/liquid-diet-bottle-holder-2.jpg" alt="Liquid Diet Bottle Holder — additional view 2" width="300">
+<img src="images/liquid-diet-bottle-holder-2.jpg" alt="Liquid Diet Bottle Holder — additional view 1" width="300">
 
 [General printing guidance](../../README.md#printing)

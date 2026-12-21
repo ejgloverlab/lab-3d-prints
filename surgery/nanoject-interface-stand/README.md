@@ -13,6 +13,6 @@ Adjustable stand for the Nanoject interface.
 
 ## Additional views
 
-<img src="images/stereotax-injector-stand-1.jpg" alt="Adjustable Nanoject Interface Stand — additional view 1" width="300"> <img src="images/stereotax-injector-stand-2.jpg" alt="Adjustable Nanoject Interface Stand — additional view 2" width="300">
+<img src="images/stereotax-injector-stand-1.jpg" alt="Adjustable Nanoject Interface Stand — additional view 1" width="300">
 
 [General printing guidance](../../README.md#printing)

@@ -10,6 +10,6 @@ Use supports as needed for the 6-syringe holder.
 
 ## Additional views
 
-<img src="images/stackable-syringe-holder-1.jpg" alt="Stackable Syringe Holder — additional view 1" width="300"> <img src="images/stackable-syringe-holder-2.jpg" alt="Stackable Syringe Holder — additional view 2" width="300">
+<img src="images/stackable-syringe-holder-2.jpg" alt="Stackable Syringe Holder — additional view 1" width="300">
 
 [General printing guidance](../../README.md#printing)
