@@ -16,4 +16,4 @@ For Med Associates rat operant chambers with a Drug Delivery Arm mounting arrang
 - Slide the counterweight hook to fine-tune balance.
 - Adjust the travel-stop screw to limit downward movement and help prevent rats from pulling the commutator down and reaching the optical fibers.
 
-[General printing guidance](../../README.md#printing) · [Original Thingiverse listing](https://www.thingiverse.com/thing:5696875)
+[General printing guidance](../../README.md#printing)

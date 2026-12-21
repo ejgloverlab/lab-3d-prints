@@ -20,4 +20,4 @@ Check fit with your magazine or grid.
 
 <img src="images/food-tray-3.jpg" alt="Stackable Food Tray — additional view 3" width="300"> <img src="images/food-tray-4.jpg" alt="Stackable Food Tray — additional view 4" width="300">
 
-[General printing guidance](../../README.md#printing) · [Original Thingiverse listing](https://www.thingiverse.com/thing:6301797)
+[General printing guidance](../../README.md#printing)

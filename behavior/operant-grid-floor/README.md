@@ -12,4 +12,4 @@ No supports.
 
 <img src="images/operant-grid-floor-1.jpg" alt="Operant Grid Floor — additional view 1" width="300"> <img src="images/operant-grid-floor-2.jpg" alt="Operant Grid Floor — additional view 2" width="300">
 
-[General printing guidance](../../README.md#printing) · [Original Thingiverse listing](https://www.thingiverse.com/thing:5814084)
+[General printing guidance](../../README.md#printing)

@@ -12,4 +12,4 @@ Use the screw and nut set from the Med Associates Drug Delivery Arm or equivalen
 
 <img src="images/balance-arm-mount-1.jpg" alt="Commutator Balance Arm Mount — additional view 1" width="300"> <img src="images/balance-arm-mount-2.jpg" alt="Commutator Balance Arm Mount — additional view 2" width="300">
 
-[General printing guidance](../../README.md#printing) · [Original Thingiverse listing](https://www.thingiverse.com/thing:6670501)
+[General printing guidance](../../README.md#printing)

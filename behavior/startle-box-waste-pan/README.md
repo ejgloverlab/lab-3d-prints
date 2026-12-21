@@ -14,4 +14,4 @@ For standard Med Associates rat startle boxes.
 
 <img src="images/startle-waste-pan-1.jpg" alt="Startle Box Waste Pan — additional view 1" width="300"> <img src="images/startle-waste-pan-2.jpg" alt="Startle Box Waste Pan — additional view 2" width="300">
 
-[General printing guidance](../../README.md#printing) · [Original Thingiverse listing](https://www.thingiverse.com/thing:6707928)
+[General printing guidance](../../README.md#printing)

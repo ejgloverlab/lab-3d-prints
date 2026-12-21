@@ -14,4 +14,4 @@ Print the ring and door.
 
 Check hinge and lock operation.
 
-[General printing guidance](../../README.md#printing) · [Original Thingiverse listing](https://www.thingiverse.com/thing:5696945)
+[General printing guidance](../../README.md#printing)

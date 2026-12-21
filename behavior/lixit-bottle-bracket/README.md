@@ -12,4 +12,4 @@ No supports.
 
 <img src="images/operant-bottle-bracket-1.jpg" alt="Lixit Bottle Bracket — additional view 1" width="300"> <img src="images/operant-bottle-bracket-2.jpg" alt="Lixit Bottle Bracket — additional view 2" width="300">
 
-[General printing guidance](../../README.md#printing) · [Original Thingiverse listing](https://www.thingiverse.com/thing:5814086)
+[General printing guidance](../../README.md#printing)

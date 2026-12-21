@@ -20,4 +20,4 @@ Mount using the top screw of the receptacle. The original-style dispenser can ti
 
 <img src="images/dispenser-mount-5.jpg" alt="Pellet Dispenser Mount — additional view 5" width="300"> <img src="images/dispenser-mount-6.jpg" alt="Pellet Dispenser Mount — additional view 6" width="300">
 
-[General printing guidance](../../README.md#printing) · [Original Thingiverse listing](https://www.thingiverse.com/thing:6670538)
+[General printing guidance](../../README.md#printing)

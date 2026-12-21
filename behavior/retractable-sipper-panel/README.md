@@ -14,4 +14,4 @@ No supports.
 
 <img src="images/operant-sipper-panel-3.jpg" alt="Retractable Sipper Panel — additional view 3" width="300">
 
-[General printing guidance](../../README.md#printing) · [Original Thingiverse listing](https://www.thingiverse.com/thing:5814079)
+[General printing guidance](../../README.md#printing)
