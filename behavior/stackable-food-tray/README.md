@@ -2,9 +2,9 @@
 
 For Med Associates rat operant chambers. Two variants: snap-fit to the grid-floor rods or mount to the food magazine.
 
-<img src="images/food-tray-sqr.jpg" alt="Stackable Food Tray" width="500">
+<img src="images/food-tray-magazine-installed.jpg" alt="Magazine-mounted food tray installed" width="500">
 
-*Grid-floor variant shown; magazine-fit photo pending.*
+Magazine-mounted variant shown above; the grid-floor variant is shown below.
 
 ## Printing
 
@@ -16,8 +16,10 @@ Check fit with your magazine or grid.
 
 ## Additional views
 
-<img src="images/food-tray-1.jpg" alt="Stackable Food Tray — additional view 1" width="300"> <img src="images/food-tray-2.jpg" alt="Stackable Food Tray — additional view 2" width="300">
+<img src="images/food-tray-magazine-fit.jpg" alt="Magazine-mounted food tray" width="300"> <img src="images/food-tray-sqr.jpg" alt="Grid-floor snap-fit variant installed" width="300">
 
-<img src="images/food-tray-3.jpg" alt="Stackable Food Tray — additional view 3" width="300">
+<img src="images/food-tray-1.jpg" alt="Grid-floor tray dimensions" width="300"> <img src="images/food-tray-2.jpg" alt="Stacked grid-floor trays" width="300">
+
+<img src="images/food-tray-3.jpg" alt="Grid-floor tray in chamber" width="300">
 
 [General printing guidance](../../README.md#printing)

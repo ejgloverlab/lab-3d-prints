@@ -2,7 +2,7 @@
 
 Ring-stand mount for the balance arm, allowing horizontal rotation over larger arenas.
 
-<img src="images/opto-1.png" alt="Commutator Balance Arm Mount" width="500">
+<img src="images/balance-arm-mount-sqr.jpg" alt="Ring-stand balance arm mount installed" width="500">
 
 ## Assembly and use
 
@@ -10,6 +10,6 @@ Use the screw and nut set from the Med Associates Drug Delivery Arm or equivalen
 
 ## Additional views
 
-<img src="images/balance-arm-mount-sqr.jpg" alt="Commutator Balance Arm Mount — additional view 1" width="300"> <img src="images/balance-arm-mount-2.jpg" alt="Commutator Balance Arm Mount — additional view 2" width="300">
+<img src="images/balance-arm-mount-2.jpg" alt="Ring-stand mount detail" width="300"> <img src="images/opto-1.png" alt="Shared balance arm assembly render" width="300">
 
 [General printing guidance](../../README.md#printing)
