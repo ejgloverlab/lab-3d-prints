@@ -10,6 +10,6 @@ Mount with a matching screw and nut. The screw opening is Ø5.5 mm and the nut r
 
 ## Additional views
 
-<img src="images/ferrule-holder-hardware.jpg" alt="Ferrule holder and mounting hardware" width="300">
+<img src="images/ferrule-holder-hardware.jpg" alt="Ferrule holder and mounting hardware" width="300"> <img src="images/stereotaxic-ferrule-holder-2.jpg" alt="Stereotax ferrule holder — additional view" width="300">
 
 [General printing guidance](../../README.md#printing)
